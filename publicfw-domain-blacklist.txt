@@ -35,9 +35,17 @@ oktacheck.it.com
 oktacheck.it.com/
 oktacheck.it.com/*
 events.core-windows.net
+events.core-windows.net/
+events.core-windows.net/*
 *.core-windows.net
+*.core-windows.net/
+*.core-windows.net/*
 *.footybite.ac
+*.footybite.ac/
+*.footybite.ac/*
 footybite.ac
+footybite.ac/
+footybite.ac/*
 alberfine.s3.us-east-2.amazonaws.com
 alberfine.s3.us-east-2.amazonaws.com/
 alberfine.s3.us-east-2.amazonaws.com/*
